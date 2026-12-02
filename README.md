@@ -81,6 +81,7 @@
 | [0018-4sum](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
+| [0046-permutations](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -115,6 +116,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0078-subsets) |
 | [0095-unique-binary-search-trees-ii](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0095-unique-binary-search-trees-ii) |
 ## Binary Search Tree
