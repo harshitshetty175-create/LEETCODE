@@ -46,6 +46,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0043-multiply-strings) |
 | [0065-valid-number](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0065-valid-number) |
@@ -105,6 +106,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 ## Dynamic Programming
 |  |
@@ -182,4 +184,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0070-climbing-stairs) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
