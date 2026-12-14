@@ -34,6 +34,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0067-add-binary) |
@@ -45,6 +46,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0038-count-and-say) |
@@ -170,6 +172,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/harshitshetty175-create/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Sorting
 |  |
